@@ -5,6 +5,8 @@
 - **Live Clinical Web Demo:** [https://nabdmasr.nbra.in](https://nabdmasr.nbra.in)
 - **Technical Preprint PDF:** [Nabd_Masr_Nadeem_CXR_V8_Technical_Report.pdf](./Nabd_Masr_Nadeem_CXR_V8_Technical_Report.pdf)
 - **Official Author Entity Home:** [https://nadeembadr.com/about/](https://nadeembadr.com/about/)
+- **Author ORCID iD:** [0009-0005-5836-2631](https://orcid.org/0009-0005-5836-2631)
+- **Google Scholar:** [Nadeem Badr](https://scholar.google.com/citations?user=syoapysAAAAJ)
 - **Interactive Portfolio:** [https://nadeembadr.com/](https://nadeembadr.com/)
 - **1080p Technical Explainer:** [YouTube (@NadeemMBadr)](https://youtu.be/50wOCC5WHJc)
 
