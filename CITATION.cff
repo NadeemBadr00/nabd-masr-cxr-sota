@@ -11,6 +11,7 @@ authors:
     website: "https://nadeembadr.com/about/"
 repository-code: "https://github.com/NadeemBadr00/nabd-masr-cxr-sota"
 url: "https://nabdmasr.nbra.in"
+doi: "10.5281/zenodo.24861741"
 version: "8.0.0"
 date-released: "2026-12-05"
 keywords:
