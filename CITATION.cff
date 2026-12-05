@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+title: "Nabd Masr (Nadeem_CXR V8 SOTA): Calibrated 14-Pathology Clinical Chest Radiograph Diagnosis with Spatial Attention Localization"
+message: "If you reference this technical report or clinical AI system, please cite it using the metadata below."
+type: software
+authors:
+  - given-names: Nadeem
+    family-names: Badr
+    email: hi@nadeembadr.com
+    affiliation: "Helwan International Technological University (HITU); NBrain; BIOSTACK Digital Solutions LLC"
+    website: "https://nadeembadr.com/about/"
+repository-code: "https://github.com/NadeemBadr00/nabd-masr-cxr-sota"
+url: "https://nabdmasr.nbra.in"
+version: "8.0.0"
+date-released: "2026-12-05"
+keywords:
+  - chest-xray
+  - medical-imaging
+  - clinical-ai
+  - rad-dino
+  - platt-calibration
+  - spatial-attention
+  - vindr-cxr
+  - nabd-masr
+  - nadeem-badr
+license: CC-BY-4.0
