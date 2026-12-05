@@ -3,6 +3,9 @@
 **Author:** [Eng. Nadeem Badr (م. نديم بدر)](https://nadeembadr.com/about/) — Senior AI Engineer, Founder of [NBrain](https://nbra.in), Co-Founder & AI R&D Lead at BIOSTACK Digital Solutions LLC, Ranked #1 AI Cohort at Helwan International Technological University (HITU, 4.0 / 4.0 GPA)
 
 - **Live Clinical Web Demo:** [https://nabdmasr.nbra.in](https://nabdmasr.nbra.in)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24861741.svg)](https://doi.org/10.5281/zenodo.24861741)
+
+- **Official CERN Zenodo DOI:** [10.5281/zenodo.24861741](https://doi.org/10.5281/zenodo.24861741) ([Zenodo Record](https://zenodo.org/records/24861741))
 - **Technical Preprint PDF:** [Nabd_Masr_Nadeem_CXR_V8_Technical_Report.pdf](./Nabd_Masr_Nadeem_CXR_V8_Technical_Report.pdf)
 - **Official Author Entity Home:** [https://nadeembadr.com/about/](https://nadeembadr.com/about/)
 - **Author ORCID iD:** [0009-0005-5836-2631](https://orcid.org/0009-0005-5836-2631)
